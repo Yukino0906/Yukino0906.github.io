@@ -1,5 +1,21 @@
 /* Additional project figures preserve the complete scientific image. */
 .prose .fabrication-photo img { max-height: 36rem; object-fit: contain; }
+.dac-pair {
+  display: grid;
+  grid-template-columns: 1.46fr 1fr;
+  gap: 1.25rem;
+  margin: 29px 0;
+}
+.prose .dac-pair figure { margin: 0; min-width: 0; }
+.dac-schematic > a, .dac-trace > a { display: block; background: black; cursor: zoom-in; }
+.dac-trace figcaption a { white-space: nowrap; }
+.prose .dac-schematic img, .prose .dac-trace img { display: block; border: 0; }
+/* Increase color contrast on the dark ViVA grid. Linked exports stay unchanged. */
+.dac-trace img { filter: url(#viva-contrast) brightness(1.65); }
+.prose .dac-schematic img { filter: brightness(1.35); }
+@media (max-width: 760px) {
+  .dac-pair { grid-template-columns: 1fr; gap: 1.6rem; }
+}
 .project-copy .project-role, .project-meta .project-role {
   color: var(--blue);
   font-size: .84rem;
